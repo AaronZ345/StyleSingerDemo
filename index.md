@@ -33,17 +33,15 @@ global style class: tenor happy
 		</tr>
 	</tbody>
 </table>
-<table style='width: 100%;'>
+<table style='width: 66.7%;'>
 	<thead>
 		<tr>
-			<th style="text-align: center">Ref(vocoder)</th>
 			<th style="text-align: center">Styler</th>
 			<th style="text-align: center">GenerSpeech</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/ref/001.wav" type="audio/wav"></audio></td>
 			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/styler/001.wav" type="audio/wav"></audio></td>
 			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/speech/001.wav" type="audio/wav"></audio></td>
 		</tr>
@@ -83,17 +81,15 @@ global style class: alto sad
 		</tr>
 	</tbody>
 </table>
-<table style='width: 100%;'>
+<table style='width: 66.7%;'>
 	<thead>
 		<tr>
-			<th style="text-align: center">Ref(vocoder)</th>
 			<th style="text-align: center">Styler</th>
 			<th style="text-align: center">GenerSpeech</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/ref/002.wav" type="audio/wav"></audio></td>
 			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/styler/002.wav" type="audio/wav"></audio></td>
 			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/speech/002.wav" type="audio/wav"></audio></td>
 		</tr>
@@ -133,17 +129,15 @@ global style class: alto sad
 		</tr>
 	</tbody>
 </table>
-<table style='width: 100%;'>
+<table style='width: 66.7%;'>
 	<thead>
 		<tr>
-			<th style="text-align: center">Ref(vocoder)</th>
 			<th style="text-align: center">Styler</th>
 			<th style="text-align: center">GenerSpeech</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/ref/003.wav" type="audio/wav"></audio></td>
 			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/styler/003.wav" type="audio/wav"></audio></td>
 			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/parallel/speech/003.wav" type="audio/wav"></audio></td>
 		</tr>
@@ -176,18 +170,6 @@ In out-of-domain (OOD) scenarios, we utilize unseen reference audio with target 
 global style class: tenor happy
 
 Effectively capturing the timbre, emotion, pitch transitions, vocal techniques, and delicate articulation skills.
-<table style='width: 33.3%;'>
-	<thead>
-		<tr>
-			<th style="text-align: center">Ref(vocoder)</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/nonparallel/ref/001.wav" type="audio/wav"></audio></td>
-		</tr>
-	</tbody>
-</table>
 
 Target: 吹向我脸庞 AP 想起你轻柔的话语 AP 曾打湿我眼眶 AP
 <table style='width: 100%;'>
@@ -227,18 +209,6 @@ Target: 吹向我脸庞 AP 想起你轻柔的话语 AP 曾打湿我眼眶 AP
 global style class: alto sad
 
 Successfully transferring the timbre, emotion, vocal techniques, and subtle elongation in articulation skills.
-<table style='width: 33.3%;'>
-	<thead>
-		<tr>
-			<th style="text-align: center">Ref(vocoder)</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/nonparallel/ref/002.wav" type="audio/wav"></audio></td>
-		</tr>
-	</tbody>
-</table>
 
 Target: 幸福没有那么容易 AP 才会特别让人着迷 AP 什么都不懂的年纪 AP
 <table style='width: 100%;'>
@@ -278,18 +248,6 @@ Target: 幸福没有那么容易 AP 才会特别让人着迷 AP 什么都不懂�
 global style class: alto sad
 
 Successfully transferring the timbre, emotion, vocal techniques, vibrato skill, and subtle elongation in articulation skill.
-<table style='width: 33.3%;'>
-	<thead>
-		<tr>
-			<th style="text-align: center">Ref(vocoder)</th>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/nonparallel/ref/003.wav" type="audio/wav"></audio></td>
-		</tr>
-	</tbody>
-</table>
 
 Target: 修炼爱情的心酸 AP 学会放好以前的渴望 AP 我们那些信仰要忘记多难
 <table style='width: 100%;'>
@@ -348,17 +306,15 @@ global style class: alto sad
 	</tbody>
 </table>
 
-<table style='width: 100%;'>
+<table style='width: 66.7%;'>
 	<thead>
 		<tr>
-			<th style="text-align: center">Ref(vocoder)</th>
 			<th style="text-align: center">StyleSinger</th>
 			<th style="text-align: center">wo UMLN</th>
 		</tr>
 	</thead>
 	<tbody>
 		<tr>
-			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/ablation/ref/001.wav" type="audio/wav"></audio></td>
 			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/ablation/stylesinger/001.wav" type="audio/wav"></audio></td>
 			<td style="text-align: center"><audio preload="none" controls style="width: 150px;"><source src="wavs/ablation/wo umln/001.wav" type="audio/wav"></audio></td>
 		</tr>
